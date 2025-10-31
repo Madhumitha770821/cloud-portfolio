@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Madhumitha portfolio</title>
+        <style>
+            body{
+                font-family:"Poppins",sanis-serif;
+                background:#f5f7fa;
+                color:#333;
+                text-align:center;
+                margin:0;
+                padding:0;
+            
+            }
+            header{
+                background: #3498db;
+                color:white;
+                padding:20px;
+                margin:30 px auto;
+                width:80%;
+                max-width:600 px;
+                background: white;
+                padding:20px;
+                border-radius: 10px;
+                box-shadow: 0 2px 10px;
+                ul{list-style:none; padding:0;}
+                li{padding:5 px 0;}
+
+            }
+        </style>
+    </head>
+    <body>
+
+        <h1>Madhumitha</h1>
+        <h3>AI-Data science student</h3>
+   
+    <section>
+        <p>I'm passinate about Full stack application </p>
+        <h2>Skils</h2>
+        <p> python | c | HTML | CSS | Java script | MongoDB </p>
+        <h2>Poject</h2>
+        <ul>
+            <li> <b> Segment analysis</b> -detect good or bad reviews</li>
+            <li> <b> Fitness Coach</b> -Teach and track the daliy workouts</li>
+        </ul>
+        
+     <section class="contact">
+        <h2>Contact</h2>
+        <p>Email: madhumitha@gmail.com</p>
+        <p>GitHub: <a href="https://github.com/yourusername" target="_blank">madhumitha</a></p>
+    </section>
+    </body>
+</html>    
+                     
